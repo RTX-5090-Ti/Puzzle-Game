@@ -86,6 +86,7 @@ span {
 /* style Phàn nội dung  trò chơi */
 .content {
   display: flex;
+  flex-wrap: wrap;
   gap: 15px;
   align-items: flex-start;
   width: 80%;
@@ -194,6 +195,7 @@ span {
 .right-move-title {
   font-size: 14px;
   font-weight: 700;
+  text-align: center;
 }
 .right-move-arows-item,
 .right-move-key-item {
@@ -212,6 +214,7 @@ span {
   background-color: #e1e3e8;
   border-radius: 8px;
   width: 35px;
+  max-width: 100%;
   aspect-ratio: 1 / 1;
   display: inline-flex;
   align-items: center;
@@ -256,6 +259,68 @@ td {
 }
 .hidden {
   display: none;
+}
+@media (max-width: 767px) {
+  .main {
+    gap: 10px;
+    width: 100%;
+  }
+  .content {
+    width: 100%;
+  }
+  .content-left {
+    width: 100%;
+  }
+  .content-right {
+    width: 100%;
+  }
+  .left-item {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .right-time {
+    gap: 15px;
+    padding: 10px;
+  }
+  .right-time-clock {
+    font-size: 16px;
+    font-weight: 500;
+  }
+  .right-time-count {
+    font-size: 25px;
+    font-weight: 600;
+  }
+  .key {
+    width: 25px;
+  }
+  .footer-title {
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .footer {
+    gap: 10px;
+  }
+  .footer-table tr th {
+    font-size: 12px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .main {
+    width: 100%;
+    gap: 10px;
+  }
+  .content {
+    width: 100%;
+  }
+  .content-left {
+    width: calc(75% - 10px);
+  }
+  .content-right {
+    width: calc(25% - 10px);
+  }
+  .right-move-title {
+    text-align: center;
+  }
 }
 
 /* Hiệu ứng  tung  bông */
